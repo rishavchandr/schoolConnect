@@ -12,5 +12,8 @@ app.get('/health' , (req,res) => {
     })
 })
 
+import schoolRouter from './routers/school.routes.js'
+
+app.use('/api/v1' , schoolRouter)
 
 export {app}
